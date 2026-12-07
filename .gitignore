@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.zip
+*.docx
+*.json
+*.log
+config.yaml
+targets.txt
+results*
+screenshots-original/
+
