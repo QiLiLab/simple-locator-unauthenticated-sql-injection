@@ -4,8 +4,7 @@
 Run this only on a WordPress instance you own or are authorized to test:
     python repro.py http://localhost:8000
 
-This public adaptation of the source report's script does not enumerate hosts,
-query WordPress users, or print database identifiers or response bodies.
+The script checks one supplied site for the fixed marker.
 """
 
 from __future__ import annotations
